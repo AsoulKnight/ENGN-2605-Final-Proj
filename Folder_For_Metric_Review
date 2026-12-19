@@ -1,0 +1,18 @@
+# 1. Create the new folder
+mkdir Folder_Metric_Review
+
+# 2. Move everything in with git mv
+git mv Affine-Pose-Graph-Optimisation Folder_Metric_Review/
+
+git mv "Final Folder of Files"  Folder_Metric_Review/
+git mv Measuring_Code  Folder_Metric_Review/
+git mv Paper_Results  Folder_Metric_Review/
+git mv Testing_Measuring_PSNR  Folder_Metric_Review/
+git mv .gitattributes  Folder_Metric_Review/
+git mv README.md  Folder_Metric_Review/
+git mv READ_ME_TO_REVIEW_HOW_TO_*  Folder_Metric_Review/
+
+# 3. Commit and push
+git add -A
+git commit -m "Move all items into Folder_Metric_Review"
+git push
